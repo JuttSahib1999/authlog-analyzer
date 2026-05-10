@@ -1,0 +1,38 @@
+Python
+pycache/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+Output files
+*.json
+*.csv
+output/
+
+Log files (except samples)
+.log
+!samples/.log
+.evtx
+!samples/.evtx
+
+OS
+Thumbs.db
+Desktop.ini

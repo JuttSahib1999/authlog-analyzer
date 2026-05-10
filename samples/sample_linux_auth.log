@@ -1,0 +1,8 @@
+May 10 08:23:15 server sshd[1234]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 10 08:23:18 server sshd[1235]: Failed password for admin from 192.168.1.100 port 22 ssh2
+May 10 08:23:21 server sshd[1236]: Failed password for invalid user test from 10.0.0.50 port 22 ssh2
+May 10 08:24:05 server sshd[1237]: Failed password for ubuntu from 172.16.0.25 port 22 ssh2
+May 10 08:24:08 server sshd[1238]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 10 08:30:15 server sshd[1241]: Failed password for mysql from 10.0.0.50 port 22 ssh2
+May 10 08:35:22 server sshd[1242]: Failed password for postgres from 192.168.1.200 port 22 ssh2
+May 10 08:40:00 server sshd[1243]: Failed password for root from 10.0.0.50 port 22 ssh2
